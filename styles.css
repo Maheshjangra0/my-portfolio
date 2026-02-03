@@ -1,0 +1,115 @@
+:root {
+  --bg: #0b1021;
+  --bgLight: #0d1326;
+  --muted: #8a94a6;
+}
+
+html {
+  scroll-behavior: smooth;
+  perspective: 1000px;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(99, 102, 241, 0.2), transparent 60%),
+    radial-gradient(900px 500px at 100% 10%, rgba(34, 211, 238, 0.14), transparent 60%),
+    linear-gradient(180deg, #f7f8fc, #ffffff);
+  transform-style: preserve-3d;
+}
+
+.dark body,
+body.dark {
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(99, 102, 241, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 100% 10%, rgba(34, 211, 238, 0.12), transparent 60%),
+    linear-gradient(180deg, #0b1021, #090d1a 20%, #0a0f1f 70%, #080c19);
+}
+
+.nav-blur {
+  backdrop-filter: saturate(180%) blur(14px);
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.38));
+  backdrop-filter: blur(10px);
+}
+
+.dark .glass {
+  background: linear-gradient(180deg, rgba(14, 19, 36, 0.7), rgba(14, 19, 36, 0.45));
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #60a5fa, #34d399, #22d3ee, #a78bfa);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientX 10s ease infinite;
+}
+
+.btn-primary {
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.6);
+  color: #fff;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Effects */
+.perspective-card {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.project-card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.project-card-3d:hover {
+  transform: rotateY(5deg) rotateX(-5deg) scale(1.02);
+}
+
+.hero-3d {
+  perspective: 1200px;
+}
+
+.hero-title-3d {
+  transform-style: preserve-3d;
+}
+
+.parallax-element {
+  transform: translateZ(0);
+}
+
+.skill-bar-3d {
+  transform-style: preserve-3d;
+}
+
+.section-3d {
+  perspective: 1000px;
+}
